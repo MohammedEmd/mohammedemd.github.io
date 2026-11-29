@@ -302,6 +302,137 @@ footer h4{margin:0 0 14px;font-size:1.1rem;font-weight:900;color:var(--orange)}
 .h2 .o{background:linear-gradient(var(--orange),var(--orange)) no-repeat 100% 100%/0 4px;transition:background-size 1.1s var(--ease) .5s;padding-bottom:4px}
 .rv.in .h2 .o,.nomo .h2 .o{background-size:100% 4px}
 #glow{position:fixed;left:0;top:0;width:460px;height:460px;margin:-230px 0 0 -230px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(254,86,34,.1),transparent 65%);opacity:0;transition:opacity .4s}
+
+/* ===== redesigned sections v2 ===== */
+.note.dk{border-color:rgba(243,240,231,.2);color:rgba(243,240,231,.6)}
+/* results */
+.res-sum{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid rgba(243,240,231,.14);border-radius:28px;overflow:hidden;margin-bottom:26px;background:rgba(243,240,231,.04)}
+.res-sum div{padding:26px 24px;border-left:1px solid rgba(243,240,231,.12)}.res-sum div:last-child{border-left:0}
+.res-sum strong{display:block;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:900;color:var(--orange);line-height:1;direction:ltr;text-align:right}
+.res-sum span{display:block;margin-top:8px;color:rgba(243,240,231,.7);font-weight:700}
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.res{background:var(--ivory);color:var(--navy);border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:6px;position:relative;overflow:hidden;transition:transform .45s var(--ease)}
+.res:before{content:"";position:absolute;left:-60px;top:-60px;width:170px;height:170px;border-radius:50%;border:18px solid rgba(254,86,34,.08)}
+.res.wide{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;column-gap:30px;align-content:start}
+.res.wide>*{grid-column:1}.res.wide .res-proof{grid-column:2;grid-row:1/8;align-self:center}
+.res-top{display:flex;justify-content:space-between;align-items:center}
+.res-i{font-weight:900;color:rgba(2,17,40,.18);font-size:1.6rem}
+.res h3{margin:8px 0 0;font-size:1.45rem;font-weight:900;line-height:1.3}
+.res-d{margin:0;color:var(--muted);font-size:.95rem}
+.res-num{margin:10px 0 6px}
+.res-num strong{display:block;font-size:clamp(2.6rem,4.4vw,3.8rem);font-weight:900;color:var(--orange);line-height:1;direction:ltr;text-align:right;letter-spacing:-.02em}
+.res.wide .res-num strong{font-size:clamp(3.2rem,6vw,5rem)}
+.res-num span{font-weight:800}
+.res-kpi{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin:6px 0}
+.res-kpi div:first-child{border-left:1px solid var(--line)}.res-kpi div{padding:0 12px}
+.res-kpi small{display:block;color:var(--muted);font-weight:700;font-size:.8rem}
+.res-kpi b{font-size:1.35rem;font-weight:900;direction:ltr;display:inline-block}
+.res-eff .lbl{display:flex;justify-content:space-between;font-size:.78rem;font-weight:800;color:var(--muted)}
+.res-eff .bar{height:8px;border-radius:8px;background:rgba(2,17,40,.08);overflow:hidden;margin-top:4px}
+.res-eff .bar i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(270deg,var(--orange),#ff9a78);transition:width 1.4s var(--ease) .4s}
+.res.in .res-eff .bar i,.nomo .res-eff .bar i{width:var(--w)}
+.res-proof{margin-top:12px;border:0;padding:0;background:var(--navy);border-radius:18px;overflow:hidden;cursor:zoom-in;position:relative;text-align:right}
+.res-proof img{width:100%;transition:transform .8s var(--ease)}.res-proof:hover img{transform:scale(1.04)}
+.res-proof span{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;color:rgba(243,240,231,.7);font-size:.8rem;font-weight:700}
+.res-proof span b{color:var(--ivory)}
+.res-cta{grid-column:span 2;background:linear-gradient(135deg,#0d2648,var(--navy));color:var(--ivory);border:1px solid rgba(243,240,231,.14)}
+.res-cta .chip{align-self:flex-start}
+.res-cta h3{font-size:clamp(1.8rem,3vw,2.6rem)}.res-cta .res-d{color:rgba(243,240,231,.7);max-width:520px;margin-bottom:18px}
+.res-cta .btn-line{border-color:rgba(243,240,231,.4);color:var(--ivory)}.res-cta:before{border-color:rgba(254,86,34,.18)}
+@media(max-width:700px){.res-cta{grid-column:auto}}
+/* courses */
+.crs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.crs{background:var(--navy);color:var(--ivory);border-radius:32px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 30px 70px rgba(2,17,40,.22);transition:transform .45s var(--ease)}
+.crs-ph{position:relative;height:300px;overflow:hidden;background:radial-gradient(circle at 30% 30%,#13305c,var(--navy))}
+.crs-ph img{position:absolute;left:0;bottom:0;height:100%;width:auto;object-fit:cover;-webkit-mask-image:linear-gradient(to right,#000 55%,transparent);mask-image:linear-gradient(to right,#000 55%,transparent);transition:transform 1s var(--ease)}
+.crs:hover .crs-ph img{transform:scale(1.04)}
+.crs-ph:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--navy),transparent 45%)}
+.crs-ic{position:absolute;top:20px;right:20px;width:62px;height:62px;border-radius:18px;background:var(--orange);color:#fff;display:grid;place-items:center;z-index:2;box-shadow:0 14px 30px rgba(254,86,34,.4)}
+.crs-ic svg{width:30px;height:30px}
+.crs-t{position:absolute;right:22px;bottom:16px;z-index:2}
+.crs-t small{font-weight:800;color:rgba(243,240,231,.75)}
+.crs-t h3{margin:0;font-size:2rem;font-weight:900;line-height:1.1}
+.crs-b{padding:16px 22px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.crs-tag{margin:0;color:rgba(243,240,231,.7);font-weight:700;padding-bottom:12px;border-bottom:1px solid rgba(243,240,231,.12)}
+.crs ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.crs li{display:flex;align-items:center;gap:10px;font-weight:700}
+.crs li i{flex:none;width:26px;height:26px;border-radius:8px;background:rgba(254,86,34,.16);color:var(--orange);display:grid;place-items:center}.crs li i svg{width:15px;height:15px}
+.crs-pr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}
+.crs-pr div{border:2px solid rgba(243,240,231,.25);border-radius:18px;padding:8px;text-align:center;line-height:1.15}
+.crs-pr div.on{background:var(--orange);border-color:var(--orange)}
+.crs-pr small{display:block;font-weight:700;font-size:.8rem;opacity:.85}.crs-pr b{font-size:1.9rem;font-weight:900}
+.crs .support{background:rgba(243,240,231,.08);color:var(--ivory)}
+.crs .cta2{margin-top:auto}
+.crs .btn-line{border-color:rgba(243,240,231,.4);color:var(--ivory)}.crs .btn-line:hover{background:var(--ivory);color:var(--navy)}
+.svc-row{margin-top:60px}
+.svc-row h3{font-size:1.7rem;font-weight:900;margin:0 0 18px}
+.svc-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.svc2{background:#fff;border-radius:24px;padding:22px 20px;display:flex;flex-direction:column;gap:4px;cursor:pointer;box-shadow:var(--shadow);border:2px solid transparent;transition:border-color .3s,transform .45s var(--ease)}
+.svc2:hover{border-color:var(--orange)}
+.svc2 .p{align-self:flex-start;background:var(--navy);color:var(--ivory);border-radius:12px;padding:2px 12px 6px;font-weight:900;font-size:1.2rem;margin-bottom:8px;direction:ltr}
+.svc2 .p.t{font-size:.85rem;background:var(--sand);color:var(--navy)}
+.svc2 strong{font-size:1.1rem;font-weight:900}.svc2 small{color:var(--muted)}
+/* cases */
+.cs-list{display:grid;gap:26px}
+.cs{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;background:rgba(243,240,231,.05);border:1px solid rgba(243,240,231,.12);border-radius:34px;overflow:hidden}
+.cs.rev .cs-media{order:2}
+.cs-media{position:relative;border:0;padding:0;cursor:zoom-in;min-height:340px;overflow:hidden;background:#000}
+.cs-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.cs-media:hover img{transform:scale(1.05)}
+.cs-big{position:absolute;top:18px;right:18px;background:var(--orange);color:#fff;font-weight:900;font-size:1.8rem;padding:4px 18px 10px;border-radius:16px;direction:ltr;box-shadow:0 14px 30px rgba(254,86,34,.4)}
+.cs-body{padding:38px 40px;position:relative}
+.cs-n{position:absolute;left:30px;top:16px;font-size:6rem;font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(243,240,231,.15)}
+.cs-k{color:var(--orange);font-weight:800}
+.cs-body h3{margin:4px 0 14px;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:900;line-height:1.2}
+.cs-tags{display:flex;gap:8px;flex-wrap:wrap}
+.cs-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px 0 20px}
+.cs-st{background:var(--ivory);color:var(--navy);border-radius:20px;padding:14px 8px;text-align:center}
+.cs-st i{display:grid;place-items:center;width:34px;height:34px;margin:0 auto 6px;border-radius:50%;background:var(--navy);color:var(--orange)}.cs-st i svg{width:18px;height:18px}
+.cs-st b{display:block;font-size:1.45rem;font-weight:900;direction:ltr;line-height:1.1}.cs-st small{color:var(--muted);font-weight:700;font-size:.78rem}
+.cs-st:first-child{background:var(--orange);color:#fff}.cs-st:first-child small{color:rgba(255,255,255,.85)}.cs-st:first-child i{background:#fff}
+.cs-q{margin:0;font-size:1.1rem;font-weight:700;color:rgba(243,240,231,.8);border-right:4px solid var(--orange);padding-right:14px}
+/* projects */
+.pj-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pj{background:#fff;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .45s var(--ease)}
+.pj-ph{position:relative;border:0;padding:18px 18px 0;background:linear-gradient(160deg,var(--navy),#0d2648);cursor:zoom-in;height:250px;overflow:hidden}
+.pj-ph img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:18px 18px 0 0;box-shadow:0 -10px 30px rgba(0,0,0,.3);transition:transform .9s var(--ease)}
+.pj:hover .pj-ph img{transform:translateY(-6px) scale(1.03)}
+.pj-no{position:absolute;top:10px;left:12px;z-index:2;font-weight:900;font-size:.85rem;color:var(--navy);background:var(--orange);border-radius:10px;padding:0 10px 3px;color:#fff}
+.pj-b{padding:16px 18px 20px;display:flex;flex-direction:column;gap:4px}
+.pj-b h3{margin:0;font-size:1.15rem;font-weight:900}
+.pj-b small{color:var(--muted);font-weight:700}
+.pj-tags{display:flex;gap:6px;margin:6px 0}
+.pj-tags span{font-size:.78rem;font-weight:800;border-radius:999px;padding:2px 12px 4px;background:var(--sand)}
+.pj-tags span:last-child{background:var(--navy);color:var(--ivory)}
+.pj-b p{margin:4px 0 0;display:flex;align-items:center;gap:8px;font-weight:700;font-size:.92rem}
+.pj-b p i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center}.pj-b p i svg{width:13px;height:13px}
+/* testimonials */
+.tm-score{display:flex;align-items:center;gap:12px;background:var(--orange);border-radius:24px;padding:14px 22px}
+.tm-score b{font-size:3rem;font-weight:900;line-height:1}.tm-score span{font-weight:800;line-height:1.3}
+.tm-grid{columns:3 300px;column-gap:18px}
+.tm{break-inside:avoid;margin-bottom:18px;background:var(--ivory);color:var(--navy);border-radius:28px;padding:22px 22px 18px;display:flex;flex-direction:column;gap:10px;transition:transform .45s var(--ease)}
+.tm-h{display:flex;justify-content:space-between;align-items:flex-start}
+.tm-q{font-size:4.2rem;font-weight:900;color:var(--orange);line-height:.6;height:30px}
+.tm h3{margin:0;font-size:1.6rem;font-weight:900;line-height:1.2}
+.tm-bub{position:relative;background:#e6f7dd;border-radius:18px 18px 4px 18px;padding:14px 16px 22px;box-shadow:0 6px 16px rgba(2,17,40,.06)}
+.tm-bub p{margin:0;font-weight:600;line-height:1.75}
+.tm-tick{position:absolute;left:12px;bottom:4px;font-size:.75rem;color:#34b7f1;font-weight:900;letter-spacing:-2px}
+.tm-src{align-self:flex-start;border:0;background:none;padding:4px 0;font-weight:800;color:var(--orange);cursor:zoom-in;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1080px){
+  .res-grid{grid-template-columns:1fr 1fr}.res.wide{grid-column:1/-1}
+  .crs-grid{grid-template-columns:1fr 1fr}.svc-grid{grid-template-columns:repeat(3,1fr)}
+  .cs{grid-template-columns:1fr}.cs.rev .cs-media{order:0}
+  .pj-grid{grid-template-columns:repeat(3,1fr)}
+  .res-sum{grid-template-columns:1fr 1fr}.res-sum div:nth-child(2){border-left:0}.res-sum div:nth-child(-n+2){border-bottom:1px solid rgba(243,240,231,.12)}
+}
+@media(max-width:700px){
+  .res-grid,.crs-grid{grid-template-columns:1fr}.res.wide{display:flex}.res.wide .res-proof{grid-row:auto}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .pj-grid{grid-template-columns:1fr 1fr;gap:12px}.pj-ph{height:190px;padding:12px 12px 0}.pj-b{padding:12px}
+  .cs-body{padding:26px 20px}.cs-stats{grid-template-columns:1fr 1fr}.cs-media{min-height:300px}
+  .tm-score{display:none}
+}
+
 /* responsive */
 @media(max-width:1080px){
   .links{display:none}.burger{display:grid}
@@ -412,17 +543,72 @@ footer h4{margin:0 0 14px;font-size:1.1rem;font-weight:900;color:var(--orange)}
 <section class="sec dark" id="results">
   <div class="wrap">
     <div class="head rv">
-      <div><span class="kicker"><b>02</b>إثبات قبل الكلام</span><h2 class="h2"><span class="l">نتائج حملات حقيقية</span><br><span class="o">لمجالات مختلفة</span></h2><p class="sub">نماذج موثقة من حملات على منصات Meta. الهدف مو استعراض رقم، بل إثبات القدرة على التعامل مع قطاعات وميزانيات مختلفة.</p></div>
+      <div><span class="kicker"><b>02</b>إثبات قبل الكلام</span><h2 class="h2"><span class="l">نتائج حملات حقيقية</span><br><span class="o">لمجالات مختلفة</span></h2><p class="sub">نماذج موثقة من حملات على منصات Meta، بأرقامها من مدير الإعلانات نفسه.</p></div>
     </div>
-    <div class="slider" data-slider>
-      <article class="rcard rv"><div class="im"><img class="zoom" src="assets/img/d5303b72.webp" alt="نتيجة حملة مجال السيارات" loading="lazy"></div><div class="mt"><h3>مجال السيارات</h3><p>حملة رسائل موجهة للسوق العراقي.</p><div class="mrow"><span class="m n">11,248 محادثة</span><span class="m">$0.34</span></div></div></article>
-      <article class="rcard rv"><div class="im"><img class="zoom" src="assets/img/ca864b7a.webp" alt="نتيجة حملة تجهيزات غذائية" loading="lazy"></div><div class="mt"><h3>تجهيزات غذائية</h3><p>الحملة الإعلانية الأولى للمشروع.</p><div class="mrow"><span class="m n">10,382 محادثة</span><span class="m">$0.42</span></div></div></article>
-      <article class="rcard rv"><div class="im"><img class="zoom" src="assets/img/9b627adb.webp" alt="نتيجة حملة أزياء عربية" loading="lazy"></div><div class="mt"><h3>أزياء عربية</h3><p>حجم جيد ويّا تكلفة محادثة منخفضة.</p><div class="mrow"><span class="m n">2,925 محادثة</span><span class="m">$0.11</span></div></div></article>
-      <article class="rcard rv"><div class="im"><img class="zoom" src="assets/img/4f00bfa5.webp" alt="نتيجة حملة دكتور تجميل" loading="lazy"></div><div class="mt"><h3>دكتور تجميل</h3><p>حملة محلية لتوليد محادثات مباشرة.</p><div class="mrow"><span class="m n">2,289 محادثة</span><span class="m">$0.48</span></div></div></article>
-      <article class="rcard rv"><div class="im"><img class="zoom" src="assets/img/b7084024.webp" alt="نتيجة حملة تجهيزات غذائية ثانية" loading="lazy"></div><div class="mt"><h3>تجهيزات غذائية — حملة ثانية</h3><p>استمرار وتحسين ضمن نفس القطاع.</p><div class="mrow"><span class="m n">4,125 محادثة</span><span class="m">$0.51</span></div></div></article>
-      <article class="rcard rv"><div class="im"><img class="zoom" src="assets/img/3f47aed1.webp" alt="نتيجة حملة صالون نسائي" loading="lazy"></div><div class="mt"><h3>صالون نسائي</h3><p>حملة مشروع محلي بهدف الرسائل.</p><div class="mrow"><span class="m n">519 محادثة</span><span class="m">$0.44</span></div></div></article>
+    <div class="res-sum rv">
+      <div><strong class="count">31,488</strong><span>محادثة من 6 حملات</span></div>
+      <div><strong class="count">$11,903</strong><span>إنفاق إعلاني مُدار</span></div>
+      <div><strong class="count">$0.11</strong><span>أقل تكلفة محادثة</span></div>
+      <div><strong class="count">5</strong><span>قطاعات مختلفة</span></div>
     </div>
-    <p class="note" style="border-color:rgba(243,240,231,.2);color:rgba(243,240,231,.65)">ملاحظة: النتائج تختلف حسب المشروع والعرض والمحتوى والميزانية والسوق. هذه نماذج سابقة، وليست وعداً بنتيجة ثابتة لكل مشروع.</p>
+    <div class="res-grid">
+      <article class="res rv wide">
+        <div class="res-top"><span class="chip n">نتيجة حملة • سيارات</span><span class="res-i">01</span></div>
+        <h3>مجال السيارات</h3><p class="res-d">حملة رسائل موجهة للسوق العراقي</p>
+        <div class="res-num"><strong class="count">11,248</strong><span>محادثة بدأت عبر الرسائل</span></div>
+        <div class="res-kpi"><div><small>التكلفة لكل محادثة</small><b class="o">$0.34</b></div><div><small>إجمالي الإنفاق</small><b>$3,770.12</b></div></div>
+        <div class="res-eff"><div class="lbl"><span>كفاءة التكلفة</span><span>كل ما أقل، أحسن</span></div><div class="bar"><i style="--w:52%"></i></div></div>
+        <button class="res-proof" data-full="assets/img/d5303b72.webp" aria-label="شوف الدليل من Meta"><img src="assets/proof/res0.webp" alt="لقطة نتيجة الحملة من Meta" loading="lazy"><span><b>الدليل من Meta</b> اضغط للتكبير</span></button>
+      </article>
+      <article class="res rv">
+        <div class="res-top"><span class="chip n">نتيجة حملة • تجهيزات غذائية</span><span class="res-i">02</span></div>
+        <h3>تجهيزات غذائية</h3><p class="res-d">الحملة الإعلانية الأولى للمشروع</p>
+        <div class="res-num"><strong class="count">10,382</strong><span>محادثة بدأت عبر الرسائل</span></div>
+        <div class="res-kpi"><div><small>التكلفة لكل محادثة</small><b class="o">$0.42</b></div><div><small>إجمالي الإنفاق</small><b>$4,357.07</b></div></div>
+        <div class="res-eff"><div class="lbl"><span>كفاءة التكلفة</span><span>كل ما أقل، أحسن</span></div><div class="bar"><i style="--w:36%"></i></div></div>
+        <button class="res-proof" data-full="assets/img/ca864b7a.webp" aria-label="شوف الدليل من Meta"><img src="assets/proof/res1.webp" alt="لقطة نتيجة الحملة من Meta" loading="lazy"><span><b>الدليل من Meta</b> اضغط للتكبير</span></button>
+      </article>
+      <article class="res rv">
+        <div class="res-top"><span class="chip n">نتيجة حملة • أزياء عربية</span><span class="res-i">03</span></div>
+        <h3>أزياء عربية</h3><p class="res-d">حجم كبير بأقل تكلفة محادثة</p>
+        <div class="res-num"><strong class="count">2,925</strong><span>محادثة بدأت عبر الرسائل</span></div>
+        <div class="res-kpi"><div><small>التكلفة لكل محادثة</small><b class="o">$0.11</b></div><div><small>إجمالي الإنفاق</small><b>$324.82</b></div></div>
+        <div class="res-eff"><div class="lbl"><span>كفاءة التكلفة</span><span>كل ما أقل، أحسن</span></div><div class="bar"><i style="--w:98%"></i></div></div>
+        <button class="res-proof" data-full="assets/img/9b627adb.webp" aria-label="شوف الدليل من Meta"><img src="assets/proof/res2.webp" alt="لقطة نتيجة الحملة من Meta" loading="lazy"><span><b>الدليل من Meta</b> اضغط للتكبير</span></button>
+      </article>
+      <article class="res rv">
+        <div class="res-top"><span class="chip n">نتيجة حملة • دكتور تجميل</span><span class="res-i">04</span></div>
+        <h3>دكتور تجميل</h3><p class="res-d">حملة محلية لمحادثات مباشرة</p>
+        <div class="res-num"><strong class="count">2,289</strong><span>محادثة بدأت عبر الرسائل</span></div>
+        <div class="res-kpi"><div><small>التكلفة لكل محادثة</small><b class="o">$0.48</b></div><div><small>إجمالي الإنفاق</small><b>$1,109.80</b></div></div>
+        <div class="res-eff"><div class="lbl"><span>كفاءة التكلفة</span><span>كل ما أقل، أحسن</span></div><div class="bar"><i style="--w:24%"></i></div></div>
+        <button class="res-proof" data-full="assets/img/4f00bfa5.webp" aria-label="شوف الدليل من Meta"><img src="assets/proof/res3.webp" alt="لقطة نتيجة الحملة من Meta" loading="lazy"><span><b>الدليل من Meta</b> اضغط للتكبير</span></button>
+      </article>
+      <article class="res rv">
+        <div class="res-top"><span class="chip n">نتيجة حملة • تجهيزات غذائية</span><span class="res-i">05</span></div>
+        <h3>تجهيزات غذائية — الحملة الثانية</h3><p class="res-d">استمرار وتحسين ضمن نفس القطاع</p>
+        <div class="res-num"><strong class="count">4,125</strong><span>محادثة بدأت عبر الرسائل</span></div>
+        <div class="res-kpi"><div><small>التكلفة لكل محادثة</small><b class="o">$0.51</b></div><div><small>إجمالي الإنفاق</small><b>$2,111.50</b></div></div>
+        <div class="res-eff"><div class="lbl"><span>كفاءة التكلفة</span><span>كل ما أقل، أحسن</span></div><div class="bar"><i style="--w:18%"></i></div></div>
+        <button class="res-proof" data-full="assets/img/b7084024.webp" aria-label="شوف الدليل من Meta"><img src="assets/proof/res4.webp" alt="لقطة نتيجة الحملة من Meta" loading="lazy"><span><b>الدليل من Meta</b> اضغط للتكبير</span></button>
+      </article>
+      <article class="res rv">
+        <div class="res-top"><span class="chip n">نتيجة حملة • صالون نسائي</span><span class="res-i">06</span></div>
+        <h3>صالون نسائي</h3><p class="res-d">حملة مشروع محلي بهدف الرسائل</p>
+        <div class="res-num"><strong class="count">519</strong><span>محادثة بدأت عبر الرسائل</span></div>
+        <div class="res-kpi"><div><small>التكلفة لكل محادثة</small><b class="o">$0.44</b></div><div><small>إجمالي الإنفاق</small><b>$230.28</b></div></div>
+        <div class="res-eff"><div class="lbl"><span>كفاءة التكلفة</span><span>كل ما أقل، أحسن</span></div><div class="bar"><i style="--w:32%"></i></div></div>
+        <button class="res-proof" data-full="assets/img/3f47aed1.webp" aria-label="شوف الدليل من Meta"><img src="assets/proof/res5.webp" alt="لقطة نتيجة الحملة من Meta" loading="lazy"><span><b>الدليل من Meta</b> اضغط للتكبير</span></button>
+      </article>
+
+      <article class="res res-cta rv">
+        <span class="chip o">حملتك الجاية؟</span>
+        <h3>تريد نتائج <span class="o">مثل هاي</span> لمشروعك؟</h3>
+        <p class="res-d">احچيلي عن مشروعك وميزانيتك، وأكلك شنو الحملة الأنسب إلك وشلون نقيس نتائجها.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto"><a class="btn btn-o" data-wa="هلا محمد، شفت نتائج حملاتك وأريد حملة مثلها لمشروعي.">ابدأ حملتك</a><a class="btn btn-line" href="#offers">أتعلم الإعلانات بنفسي</a></div>
+      </article>
+    </div>
+    <p class="note dk">ملاحظة: النتائج تختلف حسب المشروع والعرض والمحتوى والميزانية والسوق. هذه نماذج سابقة، وليست وعداً بنتيجة ثابتة لكل مشروع.</p>
   </div>
 </section>
 
@@ -431,47 +617,50 @@ footer h4{margin:0 0 14px;font-size:1.1rem;font-weight:900;color:var(--orange)}
     <div class="head rv">
       <div><span class="kicker"><b>03</b>تعلّم أو خلّي التنفيذ علينا</span><h2 class="h2"><span class="l">الخدمات</span> <span class="o">والكورسات</span></h2><p class="sub">اختار المسار حسب هدفك: تتعلم المهارة بنفسك، أو تحتاج خدمة مرتبة لمشروعك.</p></div>
     </div>
-    <div class="offers">
-      <div class="courses">
-        <article class="course rv">
-          <img src="assets/img/5040dfa5.webp" alt="كورس صناعة المحتوى والانتشار" loading="lazy">
-          <div class="cb">
-            <h3>صناعة المحتوى والانتشار</h3>
-            <div class="prices"><div><small>أونلاين</small><b>$149</b></div><div><small>حضوري</small><b>$227</b></div></div>
+    <div class="crs-grid">
+        <article class="crs rv">
+          <div class="crs-ph"><img src="assets/proof/cou0.webp" alt="محمد عماد" loading="lazy"><span class="crs-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg></span>
+            <div class="crs-t"><small>كورس</small><h3>صناعة المحتوى<br><span class="o">والانتشار</span></h3></div></div>
+          <div class="crs-b">
+            <p class="crs-tag">من الفكرة إلى محتوى يشد وينتشر</p>
+            <ul><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>كتابة الهوك</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>الريلز والكاروسيل</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>بناء الثقة</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>الانتشار العضوي</li></ul>
+            <div class="crs-pr"><div class="on"><small>أونلاين</small><b>$149</b></div><div><small>حضوري</small><b>$227</b></div></div>
             <span class="support">دعم ومتابعة بعد الكورس</span>
-            <details><summary>شنو تتعلم؟</summary><ul><li>الخوارزميات وطرق النشر</li><li>الهوك + القيمة + الطلب (CTA)</li><li>كتابة السكربتات والريلز</li><li>البراند الشخصي وترتيب الصفحة</li></ul></details>
-            <div class="cta2"><a class="btn btn-o" data-wa="هلا محمد، أريد أحجز كورس صناعة المحتوى والانتشار.">احجز</a><a class="btn btn-line" data-wa="هلا محمد، أريد تفاصيل أكثر عن كورس صناعة المحتوى.">اسأل</a></div>
+            <div class="cta2"><a class="btn btn-o" data-wa="هلا محمد، أريد أحجز كورس صناعة المحتوى والانتشار.">احجز الآن</a><a class="btn btn-line" data-wa="هلا محمد، أريد تفاصيل أكثر عن كورس صناعة المحتوى والانتشار.">اسأل</a></div>
           </div>
         </article>
-        <article class="course rv">
-          <img src="assets/img/3e454f87.webp" alt="كورس إعلانات منصات ميتا" loading="lazy">
-          <div class="cb">
-            <h3>إعلانات منصات Meta</h3>
-            <div class="prices"><div><small>أونلاين</small><b>$149</b></div><div><small>حضوري</small><b>$187</b></div></div>
+        <article class="crs rv">
+          <div class="crs-ph"><img src="assets/proof/cou1.webp" alt="محمد عماد" loading="lazy"><span class="crs-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15l5-5 4 4 7-7"/><path d="M14 7h6v6"/></svg></span>
+            <div class="crs-t"><small>كورس</small><h3>إعلانات<br><span class="o">منصات Meta</span></h3></div></div>
+          <div class="crs-b">
+            <p class="crs-tag">من الصفر إلى إطلاق وتحليل الحملات</p>
+            <ul><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>إنشاء الحساب الإعلاني</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>إطلاق الحملات</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>تحليل النتائج</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>التوسع الصحيح (Scaling)</li></ul>
+            <div class="crs-pr"><div class="on"><small>أونلاين</small><b>$149</b></div><div><small>حضوري</small><b>$187</b></div></div>
             <span class="support">دعم شهر كامل بعد الكورس</span>
-            <details><summary>شنو تتعلم؟</summary><ul><li>الحساب الإعلاني وحافظة الأعمال</li><li>إطلاق وتحليل الحملات</li><li>أسباب فشل الحملات وارتفاع التكلفة</li><li>زيادة الميزانية صح (Scaling)</li></ul></details>
-            <div class="cta2"><a class="btn btn-o" data-wa="هلا محمد، أريد أحجز كورس إعلانات Meta.">احجز</a><a class="btn btn-line" data-wa="هلا محمد، أريد تفاصيل الفرق بين أونلاين وحضوري بكورس الإعلانات.">اسأل</a></div>
+            <div class="cta2"><a class="btn btn-o" data-wa="هلا محمد، أريد أحجز كورس إعلانات Meta.">احجز الآن</a><a class="btn btn-line" data-wa="هلا محمد، أريد تفاصيل أكثر عن كورس إعلانات Meta.">اسأل</a></div>
           </div>
         </article>
-        <article class="course rv">
-          <img src="assets/img/4b118426.webp" alt="كورس الذكاء الاصطناعي" loading="lazy">
-          <div class="cb">
-            <h3>الذكاء الاصطناعي للشغل اليومي</h3>
-            <div class="prices"><div><small>أونلاين</small><b>$97</b></div><div><small>حضوري</small><b>$149</b></div></div>
+        <article class="crs rv">
+          <div class="crs-ph"><img src="assets/proof/cou2.webp" alt="محمد عماد" loading="lazy"><span class="crs-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></span>
+            <div class="crs-t"><small>كورس</small><h3>الذكاء<br><span class="o">الاصطناعي</span></h3></div></div>
+          <div class="crs-b">
+            <p class="crs-tag">استخدم AI بصناعة المحتوى والتسويق</p>
+            <ul><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>إنشاء الفيديوهات</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>كتابة السكربتات</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>إنشاء الخطط</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>التصاميم والهويات</li></ul>
+            <div class="crs-pr"><div class="on"><small>أونلاين</small><b>$97</b></div><div><small>حضوري</small><b>$149</b></div></div>
             <span class="support">دعم ومتابعة بعد الكورس</span>
-            <details><summary>شنو تتعلم؟</summary><ul><li>فيديوهات وسكربتات</li><li>تصاميم وهويات بصرية</li><li>خطط تسويقية ومحتوى شهري</li><li>قوالب وعروض تقديمية</li></ul></details>
-            <div class="cta2"><a class="btn btn-o" data-wa="هلا محمد، أريد أحجز كورس الذكاء الاصطناعي.">احجز</a><a class="btn btn-line" data-wa="هلا محمد، أريد تفاصيل كورس الذكاء الاصطناعي.">اسأل</a></div>
+            <div class="cta2"><a class="btn btn-o" data-wa="هلا محمد، أريد أحجز كورس الذكاء الاصطناعي.">احجز الآن</a><a class="btn btn-line" data-wa="هلا محمد، أريد تفاصيل أكثر عن كورس الذكاء الاصطناعي.">اسأل</a></div>
           </div>
         </article>
+    </div>
+    <div class="svc-row">
+      <h3 class="rv">خدمات <span class="o">تنفَّذ لمشروعك</span></h3>
+      <div class="svc-grid">
+        <a class="svc2 rv" data-wa="هلا محمد، أريد أحجز استشارة Zoom لمشروعي."><span class="p">$79</span><strong>استشارة Zoom</strong><small>تشخيص + خطوات عملية واضحة</small></a>
+        <a class="svc2 rv" data-wa="هلا محمد، أريد تفاصيل خدمة الهوية البصرية."><span class="p">$197</span><strong>هوية بصرية كاملة</strong><small>ألوان، خطوط، ستايل ظهور المشروع</small></a>
+        <a class="svc2 rv" data-wa="هلا محمد، أريد صفحة هبوط لمشروعي."><span class="p">$69</span><strong>صفحة هبوط</strong><small>رابط مرتب يحوّل الزائر للخطوة الصحيحة</small></a>
+        <a class="svc2 rv" data-wa="هلا محمد، أريد عرض سعر للتصوير."><span class="p t">حسب الاتفاق</span><strong>تصوير</strong><small>حسب عدد الفيديوهات والصور والموقع</small></a>
+        <a class="svc2 rv" data-wa="هلا محمد، أريد عرض سعر لتصاميم السوشل ميديا."><span class="p t">حسب الاتفاق</span><strong>تصاميم للسوشل ميديا</strong><small>بوستات، كاروسيل، ستوري وكفرات</small></a>
       </div>
-      <aside class="services rv">
-        <h3>خدمات تنفَّذ لمشروعك</h3>
-        <a class="svc" data-wa="هلا محمد، أريد أحجز استشارة Zoom لمشروعي."><div><strong>استشارة Zoom</strong><small>تشخيص + خطوات عملية واضحة</small></div><span>$79</span></a>
-        <a class="svc" data-wa="هلا محمد، أريد تفاصيل خدمة الهوية البصرية."><div><strong>هوية بصرية كاملة</strong><small>ألوان، خطوط، ستايل ظهور المشروع</small></div><span>$197</span></a>
-        <a class="svc" data-wa="هلا محمد، أريد صفحة هبوط لمشروعي."><div><strong>صفحة هبوط</strong><small>رابط واحد مرتب يحوّل الزائر للخطوة الصحيحة</small></div><span>$69</span></a>
-        <a class="svc" data-wa="هلا محمد، أريد عرض سعر للتصوير."><div><strong>تصوير</strong><small>حسب عدد الفيديوهات والصور والموقع</small></div><span class="t">حسب الاتفاق</span></a>
-        <a class="svc" data-wa="هلا محمد، أريد عرض سعر لتصاميم السوشل ميديا."><div><strong>تصاميم للسوشل ميديا</strong><small>بوستات، كاروسيل، ستوري وكفرات</small></div><span class="t">حسب الاتفاق</span></a>
-      </aside>
     </div>
   </div>
 </section>
@@ -479,13 +668,42 @@ footer h4{margin:0 0 14px;font-size:1.1rem;font-weight:900;color:var(--orange)}
 <section class="sec dark" id="cases">
   <div class="wrap">
     <div class="head rv">
-      <div><span class="kicker"><b>04</b>دراسات حالة</span><h2 class="h2"><span class="l">محتوى يلفت، يوصل،</span><br><span class="o">ويحقق أرقام</span></h2><p class="sub">هنا نركز على نتائج المحتوى الأورغانيك، مو بس حملات الإعلانات.</p></div>
-      <span class="chip">اضغط على الصورة للتكبير</span>
+      <div><span class="kicker"><b>04</b>دراسات حالة</span><h2 class="h2"><span class="l">محتوى يلفت، يوصل،</span><br><span class="o">ويحقق أرقام</span></h2><p class="sub">نتائج المحتوى الأورغانيك، مو بس حملات الإعلانات. اضغط على الصور حتى تشوف التفاصيل كاملة.</p></div>
     </div>
-    <div class="cases">
-      <article class="case rv"><img class="zoom" src="assets/img/e84a91c5.webp" alt="دراسة حالة تجهيزات دولمة الغذائية" loading="lazy"><span class="big">2.7M</span><div class="ov"><h3>تجهيزات دولمة الغذائية</h3><p>أغذية • محتوى بيعي • نماذج وصلت إلى 2.7M مشاهدة</p></div></article>
-      <article class="case rv"><img class="zoom" src="assets/img/af63429e.webp" alt="دراسة حالة عالم شانجان البخيت" loading="lazy"><span class="big">1M</span><div class="ov"><h3>عالم شانجان البخيت</h3><p>سيارات • محتوى + إعلانات • نماذج وصلت إلى 1M مشاهدة</p></div></article>
-      <article class="case rv"><img class="zoom" src="assets/img/0a6dc87e.webp" alt="دراسة حالة كحيلان للأزياء العربية" loading="lazy"><span class="big">402K</span><div class="ov"><h3>كحيلان للأزياء العربية</h3><p>أزياء • محتوى وهوية • نماذج 402K و245K و194K مشاهدة</p></div></article>
+    <div class="cs-list">
+      <article class="cs rv">
+        <button class="cs-media" data-full="assets/img/e84a91c5.webp" aria-label="كبّر دراسة الحالة"><img src="assets/proof/cas0.webp" alt="نماذج محتوى تجهيزات دولمة الغذائية" loading="lazy"><span class="cs-big">2.7M</span></button>
+        <div class="cs-body">
+          <span class="cs-n">01</span>
+          <small class="cs-k">دراسة حالة</small>
+          <h3>تجهيزات دولمة الغذائية</h3>
+          <div class="cs-tags"><span class="chip">قطاع التجهيزات الغذائية</span><span class="chip o">محتوى + إعلانات</span></div>
+          <div class="cs-stats"><div class="cs-st"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b class="count">2.7M</b><small>مشاهدة</small></div><div class="cs-st"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b class="count">522K</b><small>مشاهدة</small></div><div class="cs-st"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b class="count">229K</b><small>مشاهدة</small></div><div class="cs-st"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b class="count">61.2K</b><small>مشاهدة</small></div></div>
+          <p class="cs-q">“نتائج تفتح النفس، ومحتوى يرفع الطلبات.”</p>
+        </div>
+      </article>
+      <article class="cs rv rev">
+        <button class="cs-media" data-full="assets/img/af63429e.webp" aria-label="كبّر دراسة الحالة"><img src="assets/proof/cas1.webp" alt="نماذج محتوى عالم شانجان البخيت" loading="lazy"><span class="cs-big">1M</span></button>
+        <div class="cs-body">
+          <span class="cs-n">02</span>
+          <small class="cs-k">دراسة حالة</small>
+          <h3>عالم شانجان البخيت</h3>
+          <div class="cs-tags"><span class="chip">قطاع السيارات</span><span class="chip o">محتوى + إعلانات</span></div>
+          <div class="cs-stats"><div class="cs-st"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b class="count">1M</b><small>مشاهدة</small></div><div class="cs-st"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b class="count">500K</b><small>مشاهدة</small></div><div class="cs-st"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b class="count">132K</b><small>مشاهدة</small></div><div class="cs-st"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b class="count">111K</b><small>مشاهدة</small></div></div>
+          <p class="cs-q">“نتائج موثقة من محتوى يلفت ويبيع.”</p>
+        </div>
+      </article>
+      <article class="cs rv">
+        <button class="cs-media" data-full="assets/img/0a6dc87e.webp" aria-label="كبّر دراسة الحالة"><img src="assets/proof/cas2.webp" alt="نماذج محتوى كحيلان للأزياء العربية" loading="lazy"><span class="cs-big">402K</span></button>
+        <div class="cs-body">
+          <span class="cs-n">03</span>
+          <small class="cs-k">دراسة حالة</small>
+          <h3>كحيلان للأزياء العربية</h3>
+          <div class="cs-tags"><span class="chip">قطاع الأزياء العربية</span><span class="chip o">محتوى + إعلانات</span></div>
+          <div class="cs-stats"><div class="cs-st"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b class="count">402K</b><small>مشاهدة</small></div><div class="cs-st"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b class="count">245K</b><small>مشاهدة</small></div><div class="cs-st"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b class="count">194K</b><small>مشاهدة</small></div><div class="cs-st"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b class="count">157K</b><small>مشاهدة</small></div></div>
+          <p class="cs-q">“محتوى أفخم يعكس قيمة المنتج ويقرّب قرار الشراء.”</p>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -507,39 +725,120 @@ footer h4{margin:0 0 14px;font-size:1.1rem;font-weight:900;color:var(--orange)}
   </div>
 </section>
 
-<section class="sec" id="projects" style="padding-top:20px">
+<section class="sec" id="projects">
   <div class="wrap">
     <div class="head rv">
       <div><span class="kicker"><b>06</b>مجالات مختلفة</span><h2 class="h2"><span class="l">مشاريع</span> <span class="o">اشتغلت وياها</span></h2><p class="sub">من التجميل والأغذية إلى السيارات والتقنيات والساعات. اختلاف القطاع يغيّر الاستراتيجية، والهدف يبقى وضوح أقوى ونتيجة أفضل.</p></div>
     </div>
-    <div class="pslider" data-slider>
-      <figure class="proj rv"><img src="assets/img/6ee020a0.webp" alt="كينزي بيوتي" loading="lazy"><figcaption><strong>كينزي بيوتي</strong><span>صالون نسائي • محتوى + إعلانات</span></figcaption></figure>
-      <figure class="proj rv"><img src="assets/img/b8a505e0.webp" alt="جنة الغذاء" loading="lazy"><figcaption><strong>جنة الغذاء</strong><span>تجهيزات غذائية • محتوى + إعلانات</span></figcaption></figure>
-      <figure class="proj rv"><img src="assets/img/8f65473f.webp" alt="كحيلان للأزياء العربية" loading="lazy"><figcaption><strong>كحيلان للأزياء العربية</strong><span>أزياء • محتوى + إعلانات</span></figcaption></figure>
-      <figure class="proj rv"><img src="assets/img/e7664931.webp" alt="مزاد حيدر" loading="lazy"><figcaption><strong>مزاد حيدر</strong><span>ساعات وأنتيكات • محتوى + إعلانات</span></figcaption></figure>
-      <figure class="proj rv"><img src="assets/img/49906a06.webp" alt="Computer Tech" loading="lazy"><figcaption><strong>Computer Tech</strong><span>تقنيات وأجهزة • محتوى + إعلانات</span></figcaption></figure>
-      <figure class="proj rv"><img src="assets/img/ee9f28e4.webp" alt="عالم شانجان البخيت" loading="lazy"><figcaption><strong>عالم شانجان البخيت</strong><span>سيارات • محتوى + إعلانات</span></figcaption></figure>
-      <figure class="proj rv"><img src="assets/img/0eac1049.webp" alt="السيف لتجارة السيارات" loading="lazy"><figcaption><strong>السيف لتجارة السيارات</strong><span>سيارات • محتوى + إعلانات</span></figcaption></figure>
-      <figure class="proj rv"><img src="assets/img/b921db0f.webp" alt="تجهيزات دولمة الغذائية" loading="lazy"><figcaption><strong>تجهيزات دولمة الغذائية</strong><span>تجهيزات غذائية • محتوى + إعلانات</span></figcaption></figure>
+    <div class="pj-grid">
+      <article class="pj rv">
+        <button class="pj-ph" data-full="assets/img/6ee020a0.webp" aria-label="كبّر صورة كينزي بيوتي"><span class="pj-no">01</span><img src="assets/proof/pro0.webp" alt="حساب كينزي بيوتي" loading="lazy"></button>
+        <div class="pj-b"><h3>كينزي بيوتي</h3><small>صالون نسائي</small>
+          <div class="pj-tags"><span>محتوى</span><span>إعلانات</span></div>
+          <p><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>حضور أوضح وثقة أكبر بالحساب</p></div>
+      </article>
+      <article class="pj rv">
+        <button class="pj-ph" data-full="assets/img/b8a505e0.webp" aria-label="كبّر صورة جنة الغذاء"><span class="pj-no">02</span><img src="assets/proof/pro1.webp" alt="حساب جنة الغذاء" loading="lazy"></button>
+        <div class="pj-b"><h3>جنة الغذاء</h3><small>تجهيزات غذائية</small>
+          <div class="pj-tags"><span>محتوى</span><span>إعلانات</span></div>
+          <p><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>وصول أقوى وطلب أسرع</p></div>
+      </article>
+      <article class="pj rv">
+        <button class="pj-ph" data-full="assets/img/8f65473f.webp" aria-label="كبّر صورة كحيلان للأزياء العربية"><span class="pj-no">03</span><img src="assets/proof/pro2.webp" alt="حساب كحيلان للأزياء العربية" loading="lazy"></button>
+        <div class="pj-b"><h3>كحيلان للأزياء العربية</h3><small>أزياء عربية</small>
+          <div class="pj-tags"><span>محتوى</span><span>إعلانات</span></div>
+          <p><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>عرض أقوى ولمسة أفخم</p></div>
+      </article>
+      <article class="pj rv">
+        <button class="pj-ph" data-full="assets/img/e7664931.webp" aria-label="كبّر صورة مزاد حيدر"><span class="pj-no">04</span><img src="assets/proof/pro3.webp" alt="حساب مزاد حيدر" loading="lazy"></button>
+        <div class="pj-b"><h3>مزاد حيدر</h3><small>ساعات وأنتيكات</small>
+          <div class="pj-tags"><span>محتوى</span><span>إعلانات</span></div>
+          <p><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>ثقة أقوى وحضور أفخم</p></div>
+      </article>
+      <article class="pj rv">
+        <button class="pj-ph" data-full="assets/img/49906a06.webp" aria-label="كبّر صورة Computer Tech"><span class="pj-no">05</span><img src="assets/proof/pro4.webp" alt="حساب Computer Tech" loading="lazy"></button>
+        <div class="pj-b"><h3>Computer Tech</h3><small>تقنيات وأجهزة</small>
+          <div class="pj-tags"><span>محتوى</span><span>إعلانات</span></div>
+          <p><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>تنظيم أوضح وعرض أدق</p></div>
+      </article>
+      <article class="pj rv">
+        <button class="pj-ph" data-full="assets/img/ee9f28e4.webp" aria-label="كبّر صورة عالم شانجان البخيت"><span class="pj-no">06</span><img src="assets/proof/pro5.webp" alt="حساب عالم شانجان البخيت" loading="lazy"></button>
+        <div class="pj-b"><h3>عالم شانجان البخيت</h3><small>سيارات</small>
+          <div class="pj-tags"><span>محتوى</span><span>إعلانات</span></div>
+          <p><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>وصول أقوى ورسالة أوضح</p></div>
+      </article>
+      <article class="pj rv">
+        <button class="pj-ph" data-full="assets/img/0eac1049.webp" aria-label="كبّر صورة السيف لتجارة السيارات"><span class="pj-no">07</span><img src="assets/proof/pro6.webp" alt="حساب السيف لتجارة السيارات" loading="lazy"></button>
+        <div class="pj-b"><h3>السيف لتجارة السيارات</h3><small>سيارات</small>
+          <div class="pj-tags"><span>محتوى</span><span>إعلانات</span></div>
+          <p><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>محتوى يلفت ويبيع أقرب</p></div>
+      </article>
+      <article class="pj rv">
+        <button class="pj-ph" data-full="assets/img/b921db0f.webp" aria-label="كبّر صورة تجهيزات دولمة الغذائية"><span class="pj-no">08</span><img src="assets/proof/pro7.webp" alt="حساب تجهيزات دولمة الغذائية" loading="lazy"></button>
+        <div class="pj-b"><h3>تجهيزات دولمة الغذائية</h3><small>تجهيزات غذائية</small>
+          <div class="pj-tags"><span>محتوى</span><span>إعلانات</span></div>
+          <p><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i>محتوى يفتح النفس ويرفع الطلبات</p></div>
+      </article>
     </div>
-    <div style="text-align:center;margin-top:30px" class="rv"><a class="btn btn-o" data-wa="هلا محمد، شفت نماذج المشاريع وأريد أعرف شنو الأنسب لمشروعي.">جاهز تطوّر مشروعك؟</a></div>
+    <div style="text-align:center;margin-top:40px" class="rv"><a class="btn btn-o" data-wa="هلا محمد، شفت نماذج المشاريع وأريد أعرف شنو الأنسب لمشروعي.">جاهز تطوّر مشروعك؟</a></div>
   </div>
 </section>
 
 <section class="sec dark" id="testimonials">
   <div class="wrap">
     <div class="head rv">
-      <div><span class="kicker"><b>07</b>آراء العملاء</span><h2 class="h2"><span class="l">شنو يكولون الناس</span><br><span class="o">اللي اشتغلوا وياي؟</span></h2><p class="sub">آراء حقيقية من عملاء ومتدربين: نتائج، واستفادة من الاستشارة، ووضوح أكبر بعد التطبيق.</p></div>
+      <div><span class="kicker"><b>07</b>آراء العملاء</span><h2 class="h2"><span class="l">شنو يكولون الناس</span><br><span class="o">اللي اشتغلوا وياي؟</span></h2><p class="sub">رسائل حقيقية من عملاء ومتدربين، وتكدر تشوف الرسالة الأصلية لكل رأي.</p></div>
+      <div class="tm-score"><b>8</b><span>آراء موثقة<br>من واتساب</span></div>
     </div>
-    <div class="slider" data-slider>
-      <article class="tcard rv"><img class="zoom" src="assets/img/6fe03062.webp" alt="رأي عميل: شغلك تحفة" loading="lazy"></article>
-      <article class="tcard rv"><img class="zoom" src="assets/img/759a7987.webp" alt="رأي عميل: الاستشارة فادتني" loading="lazy"></article>
-      <article class="tcard rv"><img class="zoom" src="assets/img/13e8f063.webp" alt="رأي عميل: ترويجك فادني" loading="lazy"></article>
-      <article class="tcard rv"><img class="zoom" src="assets/img/01ed4668.webp" alt="رأي عميل: فرق السما عن الكاع" loading="lazy"></article>
-      <article class="tcard rv"><img class="zoom" src="assets/img/7caa4c70.webp" alt="رأي عميل: شرح واضح ومفيد" loading="lazy"></article>
-      <article class="tcard rv"><img class="zoom" src="assets/img/de023f10.webp" alt="رأي عميل: 10 طلبات من 5 دولار" loading="lazy"></article>
-      <article class="tcard rv"><img class="zoom" src="assets/img/4aa39228.webp" alt="رأي عميل: معلومات جديدة" loading="lazy"></article>
-      <article class="tcard rv"><img class="zoom" src="assets/img/69423499.webp" alt="رأي عميل: شغلك راقي" loading="lazy"></article>
+    <div class="tm-grid">
+      <article class="tm rv">
+        <div class="tm-h"><span class="tm-q">”</span><span class="chip">عميل خدمة</span></div>
+        <h3>شغلك <span class="o">تحفة</span></h3>
+        <div class="tm-bub"><p>شغلك تحفة، ما توقعت هيج شغل حيكون. فاجئتني بشغل إبداع ولا غلطة. ربي يوفقك ويخليك، وعاشت إيدك على هذا الإبداع.</p><span class="tm-tick">✓✓</span></div>
+        <button class="tm-src" data-full="assets/img/6fe03062.webp">شوف الرسالة الأصلية</button>
+      </article>
+      <article class="tm rv">
+        <div class="tm-h"><span class="tm-q">”</span><span class="chip">استشارة</span></div>
+        <h3>الاستشارة <span class="o">فادتني</span></h3>
+        <div class="tm-bub"><p>كلش شكراً، الاستشارة جانت جداً مفيدة وواضحة. حسيت فتحتلي نقاط ما جانت ببالي قبل. شكراً على وقتك ونصائحك القيّمة، ربي يوفقك 🌷</p><span class="tm-tick">✓✓</span></div>
+        <button class="tm-src" data-full="assets/img/759a7987.webp">شوف الرسالة الأصلية</button>
+      </article>
+      <article class="tm rv">
+        <div class="tm-h"><span class="tm-q">”</span><span class="chip">ترويج</span></div>
+        <h3>ترويجك <span class="o">فادني</span></h3>
+        <div class="tm-bub"><p>ندعيلك بالخير والله. أغلب الناس اللي بنفس مجالي توقفوا عن العمل، وأني مستمر الحمدلله، لأن طريقة ترويجك فادتني هواية.</p><span class="tm-tick">✓✓</span></div>
+        <button class="tm-src" data-full="assets/img/13e8f063.webp">شوف الرسالة الأصلية</button>
+      </article>
+      <article class="tm rv">
+        <div class="tm-h"><span class="tm-q">”</span><span class="chip">عميل خدمة</span></div>
+        <h3>فرق السما <span class="o">عن الكاع</span></h3>
+        <div class="tm-bub"><p>والله صار هواية تحديثات وزادت القوة بالشغل كلش… فرق السما عن الكاع.</p><span class="tm-tick">✓✓</span></div>
+        <button class="tm-src" data-full="assets/img/01ed4668.webp">شوف الرسالة الأصلية</button>
+      </article>
+      <article class="tm rv">
+        <div class="tm-h"><span class="tm-q">”</span><span class="chip">استشارة</span></div>
+        <h3>شرح <span class="o">واضح ومفيد</span></h3>
+        <div class="tm-bub"><p>أخويه الغالي، عاشت إيدك على الشرح والاستشارة. كلش مفيدة، وكل شرحك مفهوم.</p><span class="tm-tick">✓✓</span></div>
+        <button class="tm-src" data-full="assets/img/7caa4c70.webp">شوف الرسالة الأصلية</button>
+      </article>
+      <article class="tm rv">
+        <div class="tm-h"><span class="tm-q">”</span><span class="chip">ترويج</span></div>
+        <h3>10 طلبات <span class="o">من 5$</span></h3>
+        <div class="tm-bub"><p>عمي صارلي سنين أعاني من رسايل هواية وماكو مبيعات، بس هسه 5 دولار طلعتلي 10 طلبات. عاشت إيدك، الله يوفقك.</p><span class="tm-tick">✓✓</span></div>
+        <button class="tm-src" data-full="assets/img/de023f10.webp">شوف الرسالة الأصلية</button>
+      </article>
+      <article class="tm rv">
+        <div class="tm-h"><span class="tm-q">”</span><span class="chip">استشارة</span></div>
+        <h3>معلومات <span class="o">جديدة</span></h3>
+        <div class="tm-bub"><p>عاشت إيدك أستاذ محمد، الاستشارة جانت جداً مفيدة، واستوعبت الأخطاء اللي جنت أسويها. صار عندي وعي، وهواية أخطاء بصفحتي انتبهتلها.</p><span class="tm-tick">✓✓</span></div>
+        <button class="tm-src" data-full="assets/img/4aa39228.webp">شوف الرسالة الأصلية</button>
+      </article>
+      <article class="tm rv">
+        <div class="tm-h"><span class="tm-q">”</span><span class="chip">عميلة خدمة</span></div>
+        <h3>شغلك <span class="o">راقي</span></h3>
+        <div class="tm-bub"><p>أشكرك على تعبك وياي، وشغلك راقي. جنت مئيسة من شغلي، بس هسه كلش حبيته. يارب يرزقك أكثر وأكثر.</p><span class="tm-tick">✓✓</span></div>
+        <button class="tm-src" data-full="assets/img/69423499.webp">شوف الرسالة الأصلية</button>
+      </article>
     </div>
   </div>
 </section>
@@ -726,13 +1025,16 @@ const mq=document.getElementById("mq"); mq.innerHTML+=mq.innerHTML+mq.innerHTML+
   document.querySelectorAll(".rv").forEach(el=>{if(!el.closest(".hero"))io.observe(el);});
   // process line
   const st=document.getElementById("steps"); new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){st.classList.add("in");o.disconnect();}}),{threshold:.3}).observe(st);
+
+  // open full original images from any [data-full]
+  document.querySelectorAll("[data-full]").forEach(b=>b.addEventListener("click",()=>{lbImg.src=b.dataset.full;lbImg.alt="";lb.classList.add("open");document.body.style.overflow="hidden";}));
   // counters
   const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
     const em=e.target.querySelector("em")||e.target; const m=em.textContent.trim().match(/^([^\d]*)([\d.,]+)(.*)$/); if(!m||reduce)return;
     const [,pre,num,suf]=m,dec=(num.split(".")[1]||"").length,comma=num.includes(","),T=parseFloat(num.replace(/,/g,"")),t0=performance.now();
     const step=t=>{const p=Math.min(1,(t-t0)/1500),v=T*(1-Math.pow(1-p,3));let x=v.toFixed(dec);if(comma)x=Number(x).toLocaleString("en-US");em.textContent=pre+x+suf;p<1?requestAnimationFrame(step):em.textContent=pre+num+suf;};requestAnimationFrame(step);
   }),{threshold:.6});
-  document.querySelectorAll(".stat strong").forEach(s=>cio.observe(s));
+  document.querySelectorAll(".stat strong,.count").forEach(s=>cio.observe(s));
   // sliders
   document.querySelectorAll("[data-slider]").forEach(sc=>{
     const ui=document.createElement("div");ui.className="sui";
@@ -758,7 +1060,7 @@ const mq=document.getElementById("mq"); mq.innerHTML+=mq.innerHTML+mq.innerHTML+
   addEventListener("scroll",onS,{passive:true});onS();
   // desktop: tilt + magnetic + glow
   if(!reduce&&matchMedia("(hover:hover) and (pointer:fine)").matches){
-    document.querySelectorAll(".pcard,.rcard,.course,.case,.proj,.tcard,.stat").forEach(c=>{
+    document.querySelectorAll(".pcard,.res,.crs,.svc2,.pj,.tm,.stat").forEach(c=>{
       c.addEventListener("mousemove",e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${(-y*5).toFixed(2)}deg) rotateY(${(x*6).toFixed(2)}deg) translateY(-6px)`;});
       c.addEventListener("mouseleave",()=>c.style.transform="");
     });
